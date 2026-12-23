@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 750px;
+  margin: 40px auto;
+}
+
+.quiz-card,
+.result-card {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  color: #51358b;
+}
+
+.quiz-card > p {
+  color: #666;
+}
+
+.progress-info {
+  text-align: right;
+  margin: 20px 0 8px;
+  font-weight: bold;
+  color: #555;
+}
+
+.progress-bar {
+  height: 10px;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #6c63ff;
+  transition: width 0.3s;
+}
+
+.quiz-card h2 {
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.options {
+  display: grid;
+  gap: 12px;
+}
+
+.option {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #ddd;
+  background: #f8f8ff;
+  border-radius: 10px;
+  text-align: left;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option:hover {
+  border-color: #764ba2;
+  background: #eee9ff;
+}
+
+.option.selected {
+  background: #e0d9ff;
+  border-color: #6741d9;
+  font-weight: bold;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.navigation button,
+.restart-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.nav-btn {
+  background: #777;
+}
+
+.next-btn {
+  background: #6741d9;
+}
+
+.submit-btn {
+  background: #16a34a;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.answered {
+  color: #666;
+  margin-top: 20px;
+}
+
+.score-circle {
+  width: 130px;
+  height: 130px;
+  margin: 20px auto;
+  border-radius: 50%;
+  background: #6741d9;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.restart-btn {
+  background: #16a34a;
+  margin-top: 15px;
+}
+
+.review-title {
+  text-align: center;
+  color: white;
+  margin-top: 35px;
+}
+
+.review-card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.correct {
+  color: #15803d;
+  font-weight: bold;
+}
+
+.wrong {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.explanation {
+  background: #f1f5f9;
+  padding: 12px;
+  border-radius: 8px;
+  color: #444;
+  line-height: 1.5;
+}
+
+@media (max-width: 500px) {
+  .container {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .quiz-card,
+  .result-card {
+    padding: 20px;
+  }
+
+  .quiz-card h2 {
+    font-size: 18px;
+  }
+}
+ reduce css code remove half of the code
